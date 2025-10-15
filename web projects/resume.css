@@ -1,0 +1,315 @@
+.bg-container {
+    background-color: #191a1d;
+    background-size: cover;
+    height: 100vh;
+}
+
+.color-section-navbar {
+    color: white;
+}
+
+.navbar-bg-color {
+    background-color: #474747;
+    color: white;
+}
+
+.navbar-section-logo {
+    height: 50px;
+    border-radius: 40px;
+}
+
+#nav-item1 {
+    color: white;
+    font-size: 20px;
+}
+
+#nav-item2 {
+    color: white;
+    font-size: 20px;
+}
+
+#nav-item3 {
+    color: white;
+    font-size: 20px;
+}
+
+#nav-item4 {
+    color: white;
+    font-size: 20px;
+}
+
+#nav-item5 {
+    color: white;
+    font-size: 20px;
+}
+
+.image-section {
+
+    width: 100%;
+}
+
+.heading-section {
+    color: white;
+    font-family: "Roboto";
+    font-size: 50px;
+}
+
+.span-element {
+    color: #4b6cc1;
+}
+
+.para-section-nav {
+    color: #9aa5b1;
+    font-size: 30px;
+}
+
+.button-section {
+    color: white;
+    background-color: #4b6cc1;
+    border-width: 0px;
+    border-radius: 5px;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-weight: 500;
+}
+.bg-container3 {
+    background-image: linear-gradient(to bottom, #323f4b, #1f2933);
+}
+
+.main-heading {
+    color: #cced00;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.second-heading {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.image-section {
+    padding: 5px;
+    width: 100%;
+}
+
+.para-section {
+    color: #9aa5b1;
+    padding: 5px;
+    font-family: "Roboto";
+}
+
+.bg-container2 {
+    background-color: #1f2933;
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-right:20px;
+    border-radius:10px
+}
+
+.bottom-section-image {
+
+    width: 100%;
+
+
+}
+
+.card-container {
+    background-color: #323f4b;
+    text-align: center;
+    margin: 15px;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+}
+
+.heading-section-bottom {
+    color: white;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+.bg-container-portfolio-section1 {
+    background-color: white;
+}
+
+.bg-container-portfolio-section {
+    background-color: #3e4c59;
+}
+
+.main-heading-portfolio-section {
+    color: #cced00;
+    font-size: 25px;
+    font-family: "Roboto";
+    font-weight: 600;
+}
+
+.second-main-heading-portfolio-section {
+    color: white;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.card-container-portfolio {
+    background-color: #323f4b;
+    border-radius: 10px;
+
+}
+
+.image-section-portfolio {
+    width: 100%;
+}
+
+.bottom-section-heading-portfolio {
+    color: #9aa5b1;
+    font-size: 14px;
+    font-family: "Roboto";
+}
+
+.bottom-section-second-heading-portfolio {
+    color: white;
+    font-size: 35px;
+    font-family: "Roboto";
+}
+
+.para-section-portfolio {
+    color: #9aa5b1;
+    font-family: "Roboto";
+    font-size: 20px;
+}
+
+.anchor-element-portfolio {
+    color: #cced00;
+    font-size: 18px;
+    font-weight: 600;
+    padding-bottom: 40px;
+}
+.sevices-section-bg {
+    background-color: #52606d;
+
+}
+
+.main-heading-service-section {
+    color: #cced00;
+    font-size: 25px;
+    font-family: "Roboto";
+    font-weight: 600;
+}
+
+.second-main-heading-service-section {
+    color: white;
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.card-container-service {
+    background-color: #323f4b;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.image-section-service {
+    width: 60px;
+}
+
+.bottom-main-heading-service-section {
+    color: white;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.para-section-service {
+    color: #9aa5b1;
+    font-family: "Roboto";
+    font-size: 20px;
+}
+.bg-work-section {
+    background-image: url("https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/portfolio-work-done-bg.png");
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+
+}
+
+.font-section-work {
+    color: white;
+    font-size: 50px;
+    margin: 20px;
+
+}
+
+.second-main-heading-work-section {
+    color: white;
+    font-size: 38px;
+    font-weight: 600;
+    margin: 20px;
+
+}
+
+.para-section-work {
+    color: white;
+    font-family: "Roboto";
+    font-size: 20px;
+    margin: 20px;
+
+}
+
+hr {
+    height: 0.5px;
+    background-color: white;
+    width: 70px;
+
+
+}
+
+.bg-container-card {
+    background-color: black;
+    width: 150px;
+
+}
+.footer-section-bg {
+    background-color: #001c32;
+}
+
+.footer-image-section {
+    height: 80px;
+    width: 70px;
+    border-radius: 40px;
+}
+
+.main-heading-footer-section {
+    color: #cced00;
+    font-size: 25px;
+    font-family: "Roboto";
+    font-weight: 600;
+}
+
+.para-section-footer {
+    color: #9aa5b1;
+    font-family: "Roboto";
+    font-size: 20px;
+
+}
+
+.font-section {
+    color: #5a7184;
+    font-size: 20px;
+    background-color: #202b36;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 40px;
+}
+
+.heading-section {
+    color: #5a7184;
+    font-size: 18px;
+    text-align: center;
+}
+
+.bg-container3-footer {
+    background-color: #0d2436;
+}
